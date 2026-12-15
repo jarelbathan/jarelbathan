@@ -4,7 +4,7 @@
 
 ## 🛡️ My Cybersecurity Projects:
 
-- *Python Rule-Based Firewall & Traffic Logger Simulator*
+- [Python Rule-Based Firewall & Traffic Logger Simulator](https://github.com/jarelbathan/Python-Rule-Based-Firewall-Traffic-Logger-Simulator)
 
 ## 🏅 My Certifications
 
